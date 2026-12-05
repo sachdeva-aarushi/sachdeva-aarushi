@@ -158,7 +158,7 @@ Curated engineering domains, autonomous paradigms, and production frameworks eng
       </a>
     </td>
   </tr>
-  <!-- ROW 3: GITINTEL & KYRO -->
+  <!-- ROW 3: GITINTEL & NARRATIVE TOXICITY DETECTOR -->
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/sachdeva-aarushi/GitIntel">
@@ -166,21 +166,8 @@ Curated engineering domains, autonomous paradigms, and production frameworks eng
       </a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sachdeva-aarushi/Kyro">
-        <img src="assets/project-kyro.svg" alt="Kyro - Clinical Triage AI" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <!-- ROW 4: NARRATIVE TOXICITY DETECTOR & NIMA -->
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://github.com/sachdeva-aarushi/narrative-toxicity-detector">
         <img src="assets/project-toxicity.svg" alt="Narrative Toxicity Detector - Adversarial NLP" width="100%" />
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/sachdeva-aarushi/Nima">
-        <img src="assets/project-nima.svg" alt="Nima - Biometric Telemetry AI" width="100%" />
       </a>
     </td>
   </tr>
